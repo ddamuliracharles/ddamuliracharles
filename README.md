@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ddamulira Charles Lugemwa 👋
+# Hi, I'm Ddamulira Charles Lugemwa 
 
 ### *I craft digital experiences that solve real problems.*
 
